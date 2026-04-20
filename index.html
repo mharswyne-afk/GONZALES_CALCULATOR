@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIXEL ARCADE PRO</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🪙 COIN INSERT SCREEN -->
+<div id="bootScreen">
+  <div class="coinBox">
+    🪙 INSERT COIN
+  </div>
+  <div class="bootSub">tap start button</div>
+  <button onclick="startGame()">START</button>
+</div>
+
+<!-- ⚡ BOOT TRANSITION -->
+<div id="bootAnim" class="hidden">LOADING...</div>
+
+<!-- 🕹️ GAME -->
+<div id="game" class="hidden">
+
+  <!-- HUD -->
+  <div class="hud">
+    ❤️ <span id="lives">5</span>
+    ⭐ <span id="score">0</span>
+    🏆 <span id="trophy"></span>
+  </div>
+
+  <div class="cabinet">
+
+    <div class="screen">
+
+      <div class="crt"></div>
+      <div class="scan"></div>
+      <div class="glow"></div>
+
+      <div id="input">0</div>
+      <div id="result"></div>
+
+    </div>
+
+    <div class="keys">
+      <button onclick="press('7')">7</button>
+      <button onclick="press('8')">8</button>
+      <button onclick="press('9')">9</button>
+      <button onclick="press('/')">/</button>
+
+      <button onclick="press('4')">4</button>
+      <button onclick="press('5')">5</button>
+      <button onclick="press('6')">6</button>
+      <button onclick="press('*')">*</button>
+
+      <button onclick="press('1')">1</button>
+      <button onclick="press('2')">2</button>
+      <button onclick="press('3')">3</button>
+      <button onclick="press('-')">-</button>
+
+      <button onclick="press('0')">0</button>
+      <button onclick="clearAll()">C</button>
+      <button onclick="calc()">=</button>
+      <button onclick="press('+')">+</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- 🔊 SOUNDS (optional files) -->
+<audio id="clickSound" src="click.mp3"></audio>
+<audio id="winSound" src="win.mp3"></audio>
+<audio id="loseSound" src="lose.mp3"></audio>
+<audio id="bootSound" src="boot.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
